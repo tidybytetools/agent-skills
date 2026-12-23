@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tidy Byte Tools: llms-txt-validator"
+  short_description: "Validate llms.txt files"
+  brand_color: "#0A7F4C"

@@ -1,0 +1,9 @@
+Welcome to our site
+
+# Project
+
+## Docs
+- [Guide](https://example.com/guide)
+- [Guide again](https://example.com/guide/)
+- https://example.com/faq
+- [Old](http://example.com/old): old page

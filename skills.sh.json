@@ -1,0 +1,31 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Clean and convert data",
+      "description": "Fix JSON, pull PDF tables, turn documents into Markdown.",
+      "skills": [
+        "json-repair",
+        "pdf-table-pull",
+        "doc-to-markdown"
+      ]
+    },
+    {
+      "title": "Prepare content for AI",
+      "description": "Chunk Markdown for RAG and check llms.txt.",
+      "skills": [
+        "markdown-rag-chunker",
+        "llms-txt-validator"
+      ]
+    },
+    {
+      "title": "Check sites and MCP servers",
+      "description": "Find broken links and lint MCP tool definitions.",
+      "skills": [
+        "broken-link-checker",
+        "mcp-tool-lint"
+      ]
+    }
+  ]
+}

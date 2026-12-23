@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tidy Byte Tools: mcp-tool-lint"
+  short_description: "Lint MCP tool definitions"
+  brand_color: "#0A7F4C"

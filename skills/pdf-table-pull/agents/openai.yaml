@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tidy Byte Tools: pdf-table-pull"
+  short_description: "Pull PDF tables into CSV"
+  brand_color: "#0A7F4C"

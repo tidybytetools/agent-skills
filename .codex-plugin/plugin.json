@@ -1,0 +1,42 @@
+{
+  "name": "tidybytetools",
+  "version": "1.0.0",
+  "description": "Seven task skills for AI coding agents: repair broken JSON, pull PDF tables to CSV, convert documents and web pages to Markdown, check broken links, lint MCP tool definitions, chunk Markdown for RAG, and validate llms.txt. Local Python standard-library scripts where possible, with free browser tools and hosted options.",
+  "author": {
+    "name": "Tidy Byte Tools",
+    "url": "https://tidybytetools.com"
+  },
+  "homepage": "https://tidybytetools.com",
+  "repository": "https://github.com/tidybytetools/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "json-repair",
+    "pdf",
+    "markdown",
+    "broken-links",
+    "mcp",
+    "llms-txt",
+    "rag"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Tidy Byte Tools",
+    "shortDescription": "Repair JSON, pull PDF tables, convert docs, check links, lint MCP tools",
+    "longDescription": "Seven task skills for AI coding agents: repair broken JSON, pull PDF tables to CSV, convert documents and web pages to Markdown, check broken links, lint MCP tool definitions, chunk Markdown for RAG, and validate llms.txt. Local Python standard-library scripts where possible, with free browser tools and hosted options.",
+    "developerName": "Tidy Byte Tools",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://tidybytetools.com",
+    "defaultPrompt": [
+      "Fix this broken JSON",
+      "Pull the tables out of this PDF into CSV",
+      "Check my llms.txt"
+    ],
+    "brandColor": "#0A7F4C"
+  }
+}

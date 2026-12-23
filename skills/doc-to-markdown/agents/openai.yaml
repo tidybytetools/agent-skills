@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tidy Byte Tools: doc-to-markdown"
+  short_description: "Convert documents to Markdown"
+  brand_color: "#0A7F4C"

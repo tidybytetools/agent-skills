@@ -1,0 +1,23 @@
+{
+  "name": "tidybytetools-agent-skills",
+  "owner": {
+    "name": "Tidy Byte Tools",
+    "url": "https://tidybytetools.com"
+  },
+  "description": "Tidy Byte Tools agent skills for Claude Code",
+  "plugins": [
+    {
+      "name": "tidybytetools",
+      "source": "./",
+      "description": "Seven task skills for AI coding agents: repair broken JSON, pull PDF tables to CSV, convert documents and web pages to Markdown, check broken links, lint MCP tool definitions, chunk Markdown for RAG, and validate llms.txt. Local Python standard-library scripts where possible, with free browser tools and hosted options.",
+      "category": "productivity",
+      "tags": [
+        "agent-skills",
+        "data",
+        "markdown",
+        "mcp",
+        "links"
+      ]
+    }
+  ]
+}

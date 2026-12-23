@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tidy Byte Tools: broken-link-checker"
+  short_description: "Find broken links"
+  brand_color: "#0A7F4C"

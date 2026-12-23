@@ -1,0 +1,20 @@
+{
+  "name": "tidybytetools-agent-skills",
+  "interface": {
+    "displayName": "Tidy Byte Tools"
+  },
+  "plugins": [
+    {
+      "name": "tidybytetools",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

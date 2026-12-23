@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tidy Byte Tools: json-repair"
+  short_description: "Repair broken JSON"
+  brand_color: "#0A7F4C"

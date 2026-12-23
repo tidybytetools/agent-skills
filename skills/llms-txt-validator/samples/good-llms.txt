@@ -1,0 +1,8 @@
+# Example Docs
+
+> Short guides for the Example Docs project.
+
+## Guides
+
+- [Getting started](https://example.com/docs/start.md): Install and first steps
+- [API reference](https://example.com/docs/api.md): All endpoints

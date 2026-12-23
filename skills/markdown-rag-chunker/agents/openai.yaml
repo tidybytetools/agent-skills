@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tidy Byte Tools: markdown-rag-chunker"
+  short_description: "Chunk Markdown for RAG"
+  brand_color: "#0A7F4C"
